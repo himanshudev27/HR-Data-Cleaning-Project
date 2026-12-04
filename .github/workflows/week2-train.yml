@@ -1,0 +1,28 @@
+name: Week 2 supervised ML training
+on:
+  push:
+    paths:
+      - 'HR_Raw_Dataset.csv'
+      - 'train_week2_models.py'
+      - '.github/workflows/week2-train.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  train-and-commit-results:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: pip install pandas numpy scikit-learn tabulate
+      - name: Train and evaluate models
+        run: python train_week2_models.py
+      - name: Commit measured results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add outputs/
+          git diff --cached --quiet || (git commit -m "Add executed Week 2 model evaluation results" && git push)
