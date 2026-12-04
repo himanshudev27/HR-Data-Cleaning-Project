@@ -1,0 +1,9 @@
+Department,Employees,Leavers,Avg_Salary_INR,Avg_Performance,Avg_Attendance,Cumulative_Attrition_Pct,Avg_Leave_Days
+Engineering,75,13,84645.09,3.12,90.71,17.33,14.81
+Finance,89,10,63400.25,3.01,91.44,11.24,14.67
+Human Resources,85,15,46824.96,3.02,92.15,17.65,14.74
+IT,92,13,70645.79,3.03,90.63,14.13,14.30
+Marketing,88,14,53270.43,3.05,92.12,15.91,15.05
+Operations,81,11,50060.22,3.06,92.55,13.58,14.42
+Sales,72,10,54047.26,3.04,92.36,13.89,14.56
+Unknown,18,4,62439.11,3.06,93.15,22.22,14.89
