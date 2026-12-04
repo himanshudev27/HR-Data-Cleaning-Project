@@ -92,3 +92,23 @@ An additional notebook extends this project with machine-learning preprocessing 
 Run `pip install -r requirements.txt`, then open the Week 1 notebook in Jupyter. Keep `HR_Raw_Dataset.csv` in the repository root.
 
 **Responsible-use note:** The dataset is simulated. Employment status is used only as an educational example target and must not be used for real employment decisions.
+
+## Week 2 – Supervised Machine Learning
+
+Week 2 trains and evaluates supervised models for regression and classification using the simulated HR dataset. The training workflow runs through GitHub Actions and commits the generated comparison tables and confusion matrix.
+
+### Models evaluated
+- Regression: Linear Regression, Decision Tree, Random Forest and K-Nearest Neighbors (KNN)
+- Classification: Logistic Regression, Decision Tree, Random Forest and KNN
+
+### Results and submission
+- [Week 2 internship submission report](WEEK2_INTERNSHIP_SUBMISSION.md)
+- [Executed training results](outputs/WEEK2_TRAINING_RESULTS.md)
+- [Regression metrics](outputs/week2_regression_model_comparison.csv)
+- [Classification metrics](outputs/week2_classification_model_comparison.csv)
+- [Confusion matrix](outputs/week2_confusion_matrix.csv)
+- [Training script](train_week2_models.py)
+- [Supervised ML notebook](Week2_Supervised_ML_Models.ipynb)
+
+**Responsible-use note:** All HR data is simulated and intended for learning only. Model outputs must not be used for real employment decisions.
+
