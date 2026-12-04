@@ -5,7 +5,7 @@
 > **Data note:** This project uses 600 synthetic employee records. Attrition outcomes and reasons are simulated and do not describe a real employer.
 
 ## 1. Executive summary
-The dashboard turns workforce statistics into six accessible visual views. The dataset represents 600 employees, with 90 simulated leavers and a cumulative leaver share of 15.0%. Employment status consists of 486 Active, 24 On Leave and 90 Resigned records. Average annual salary is approximately ₹60,500; average attendance is approximately 91.8%.
+The dashboard turns workforce statistics into six accessible visual views. The dataset represents 600 employees, with 90 simulated leavers and a cumulative leaver share of 15.0%. Employment status consists of 486 Active, 24 On Leave and 90 Resigned records. Average annual salary is ₹60,381; average performance rating is 3.20/5; average attendance is 91.7%.
 
 ## 2. Metric definitions
 - Employees represented: count of employee records.
@@ -13,6 +13,7 @@ The dashboard turns workforce statistics into six accessible visual views. The d
 - Cumulative leaver share: leavers divided by all records (15.0%). This is not an annualized attrition rate.
 - Average salary: mean Annual_Salary_INR.
 - Average attendance: mean Attendance_Percentage.
+- Performance rating: average rating on the dataset's 1–5 scale.
 
 ## 3. Visual design rationale
 KPI cards establish context first. Bar charts are used for categorical comparisons because they make department and reason differences easy to compare. Chart titles state the subject, axes state units, and labels support readers who do not regularly interpret data charts. The interactive dashboard uses Plotly and opens in a browser.
@@ -34,7 +35,7 @@ Engineering has the highest department average (₹84,645), while Human Resource
 Department averages range from approximately 90.6% to 93.2%. Attendance alone is not a measure of engagement or productivity; leave policy, role requirements and work arrangements should be considered.
 
 ### Performance
-The master dataset includes ratings on a 1–5 scale. The dashboard provides a placeholder prompt to explore rating distribution by department and role; use the master CSV to create a rating-count view in Tableau or Python before making any performance-related claim.
+The average rating is 3.20/5. Rating counts are: 1 = 30, 2 = 87, 3 = 262, 4 = 173 and 5 = 48. Most records carry a rating of 3 or 4. Ratings should be interpreted alongside role expectations and review-process consistency.
 
 ## 5. Recommendations
 1. Treat department-level leaver shares as prompts for further questions, not as labels of poor management.
