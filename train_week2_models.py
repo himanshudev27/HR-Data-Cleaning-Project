@@ -24,6 +24,9 @@ for c in ["Gender","Department","Job_Role","Location","Employment_Status"]:
     df[c] = df[c].astype("string").str.strip()
 for c in ["Department","Job_Role","Location","Gender","Employment_Status"]:
     df[c] = df[c].str.title()
+# Convert pandas nullable string values to ordinary object/np.nan for sklearn imputers.
+for c in ["Gender","Department","Job_Role","Location","Employment_Status"]:
+    df[c] = df[c].astype(object).where(df[c].notna(), np.nan)
 for c in ["Age","Annual_Salary_INR","Years_of_Experience","Performance_Rating","Attendance_Percentage","Leave_Days"]:
     df[c] = pd.to_numeric(df[c], errors="coerce")
 df.loc[~df["Attendance_Percentage"].between(0,100), "Attendance_Percentage"] = np.nan
