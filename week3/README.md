@@ -11,10 +11,10 @@
 - `data/department_kpi_summary.csv`, `data/attrition_reason_summary.csv`, `data/employment_status_summary.csv` — chart-ready summaries.
 - `report/HR_Analytics_Week3_Report.md` — detailed report and interpretations.
 
-The Word version of the report is available as a downloadable submission artifact from the project conversation.
+The Word report is available as a downloadable submission artifact.
 
 ## Main results
-600 employees; 90 simulated leavers; cumulative leaver share 15.0%. Employment status: 486 Active, 24 On Leave, 90 Resigned. This is a cumulative cohort share, not an annualized attrition rate.
+600 employees; 90 simulated leavers; cumulative leaver share 15.0%. Employment status: 486 Active, 24 On Leave, 90 Resigned. Average salary ₹60,381; average attendance 91.7%.
 
 ## Responsible use
-All employee records and attrition outcomes are synthetic. Do not use this dataset for real hiring, promotion, compensation, attendance, performance or termination decisions. Descriptive patterns do not establish causation.
+All employee records and attrition outcomes are synthetic. The cumulative leaver share is not annualized. Do not use this dataset for real employment decisions or claim causal relationships.
