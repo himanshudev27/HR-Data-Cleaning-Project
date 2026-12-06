@@ -12,7 +12,7 @@
 
 | Algorithm | Clusters | Silhouette | Davies-Bouldin | Calinski-Harabasz |
 |---|---:|---:|---:|---:|
-| Hierarchical | 2 | 0.222324 | 1.682276 | 192.659708 |
+| K-Means | 2 | 0.222324 | 1.682276 | 192.659708 |
 | Hierarchical | 2 | 0.183160 | 1.894220 | 150.557664 |
 | K-Means | 3 | 0.175726 | 1.848665 | 138.780561 |
 | K-Means | 6 | 0.160459 | 1.684018 | 106.038051 |
@@ -23,7 +23,7 @@
 | Hierarchical | 5 | 0.077944 | 2.093650 | 80.825375 |
 | Hierarchical | 4 | 0.075094 | 2.114676 | 89.859354 |
 
-Note: the executed run printed the 10 configurations. The two-cluster Hierarchical row with silhouette 0.183160 is retained as printed by the run; see the CSV comparison for the full generated table.
+The best silhouette in this run was obtained by K-Means with two clusters (0.222324).
 
 ## Cross-validation results
 
