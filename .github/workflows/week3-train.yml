@@ -1,0 +1,27 @@
+name: Week 3 Unsupervised Learning and Evaluation
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "train_week3_models.py"
+      - "HR_Cleaned_Dataset.csv"
+      - "HR_Raw_Dataset.csv"
+      - ".github/workflows/week3-train.yml"
+permissions:
+  contents: write
+jobs:
+  train-and-report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt tabulate
+      - run: python train_week3_models.py
+      - uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Add Week 3 clustering and model evaluation results"
+          file_pattern: "outputs/*"
