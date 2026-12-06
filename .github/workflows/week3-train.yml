@@ -21,7 +21,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt tabulate
       - run: python train_week3_models.py
-      - uses: stefanzweifel/git-auto-commit-action@v5
+      - name: Sync latest repository changes before committing outputs\n        run: |\n          git stash push -u -m week3-generated-outputs\n          git pull --rebase origin main\n          git stash pop\n      - uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Add Week 3 clustering and model evaluation results"
           file_pattern: "outputs/*"
