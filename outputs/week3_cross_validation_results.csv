@@ -1,0 +1,1 @@
+Model,CV_Accuracy_Mean,CV_Accuracy_Std,CV_Precision_Weighted_Mean,CV_Recall_Weighted_Mean,CV_F1_Weighted_Mean\nDecision Tree,0.31875,0.052951,0.322988,0.31875,0.318489\nRandom Forest,0.3125,0.053926,0.302817,0.3125,0.304965\n
