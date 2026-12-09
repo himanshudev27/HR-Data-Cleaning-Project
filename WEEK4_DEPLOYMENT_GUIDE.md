@@ -28,7 +28,7 @@ Open `http://127.0.0.1:8000/docs` for interactive API documentation.
 POST `/predict`
 ```json
 {
-  "age":  thirty,
+  "age": 30,
   "years_of_experience": 8,
   "performance_rating": 3,
   "attendance_percentage": 92.5,
@@ -36,7 +36,7 @@ POST `/predict`
   "annual_salary_inr": 65000
 }
 ``
-Replace the illustrative word `thirty` with the number `30` in the actual JSON request.
+This is valid JSON; send it as the request body.
 
 ## Example response
 ```json
