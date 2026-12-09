@@ -138,3 +138,21 @@ Week 3 adds clustering, dimensionality reduction and model evaluation using the 
 Run locally with `pip install -r requirements.txt tabulate` followed by `python train_week3_models.py`.
 
 **Responsible-use note:** The dataset is simulated. Clusters are exploratory and classifier metrics are educational only; do not use the outputs for actual employment decisions.
+
+
+## Week 4 – AI Project Deployment & Capstone
+
+Week 4 packages the simulated HR clustering workflow as a FastAPI service. A scikit-learn preprocessing and K-Means pipeline is serialized with Joblib and loaded by the API for exploratory cluster assignment.
+
+### Week 4 files
+| File | Description |
+|---|---|
+| `train_week4_model.py` | Preprocessing, K-Means training and Joblib serialization |
+| `app.py` | FastAPI service with health and prediction endpoints |
+| `render.yaml` | Render deployment configuration |
+| `WEEK4_DEPLOYMENT_GUIDE.md` | Local setup, API testing and deployment steps |
+| `WEEK4_PRESENTATION_OUTLINE.md` | Capstone presentation content |
+
+Run `pip install -r requirements.txt`, then `python train_week4_model.py`, then `uvicorn app:app --reload`. Open `http://127.0.0.1:8000/docs` to test the API. Render deployment is configured through `render.yaml`; a live URL requires deployment from the repository owner's Render account.
+
+**Responsible-use note:** This uses simulated data. Cluster labels are exploratory groupings only and must not be used for hiring, firing, promotion, compensation, or other employment decisions.
